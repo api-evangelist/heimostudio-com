@@ -1,4 +1,4 @@
-# Crypto Risk, Funding & Liquidation Shield MCP
+# Heimo Studio
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,121 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Crypto Risk, Funding & Liquidation Shield MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://heimostudio.com/
+Heimo Studio provides deterministic compliance and verification APIs for AI agents, offering live Peppol SML/SMP lookup, Nordic KYB, EU VAT, EUDR TRACES GeoJSON, and Crypto Risk & Liquidation Shield MCP services. The platform delivers x402‑based MCP endpoints backed by official registries, with zero‑charge handling of invalid inputs and support for EU deforestation regulation checks, financial data validation, and secure micropayment processing via USDC.
+
+**Areas:** Compliance · Verification · API · AI · Finance
+
+## Heimo Studio on APIs.io
+
+Everything profiled for Heimo Studio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/heimostudio-com/](https://apis.io/providers/heimostudio-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Heimo Studio Crypto API](https://apis.io/apis/heimostudio-com/heimostudio-com-crypto-api/) — The crypto API from Heimo Studio, for crypto.
+- [Heimo Studio Demand Capture API](https://apis.io/apis/heimostudio-com/heimostudio-com-demand-capture-api/) — The demand-capture API from Heimo Studio, for demand-capture.
+- [Heimo Studio Due Diligence API](https://apis.io/apis/heimostudio-com/heimostudio-com-due-diligence-api/) — The due-diligence API from Heimo Studio, for due-diligence.
+- [Heimo Studio Einvoice API](https://apis.io/apis/heimostudio-com/heimostudio-com-einvoice-api/) — The einvoice API from Heimo Studio, for einvoice.
+- [Heimo Studio Eudr API](https://apis.io/apis/heimostudio-com/heimostudio-com-eudr-api/) — The eudr API from Heimo Studio, for eudr.
+- [Heimo Studio Financials API](https://apis.io/apis/heimostudio-com/heimostudio-com-financials-api/) — The financials API from Heimo Studio, for financials.
+- [Heimo Studio Iban API](https://apis.io/apis/heimostudio-com/heimostudio-com-iban-api/) — The iban API from Heimo Studio, for iban.
+- [Heimo Studio Kyb API](https://apis.io/apis/heimostudio-com/heimostudio-com-kyb-api/) — The kyb API from Heimo Studio, for kyb.
+- [Heimo Studio Peppol API](https://apis.io/apis/heimostudio-com/heimostudio-com-peppol-api/) — The peppol API from Heimo Studio, for peppol.
+- [Heimo Studio Tenders API](https://apis.io/apis/heimostudio-com/heimostudio-com-tenders-api/) — The tenders API from Heimo Studio, for tenders.
+- [Heimo Studio Vat API](https://apis.io/apis/heimostudio-com/heimostudio-com-vat-api/) — The vat API from Heimo Studio, for vat.
+- [Heimo Studio X402 API](https://apis.io/apis/heimostudio-com/heimostudio-com-x402-api/) — The x402 API from Heimo Studio, for x402.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Heimo Studio Agentic Access](https://apis.io/agentic-access/heimostudio-com/heimostudio-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Heimo Studio API Rules](https://apis.io/rules/heimostudio-com/heimostudio-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Heimo Studio Domain Security](https://apis.io/security/heimostudio-com/heimostudio-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://heimostudio.com/)
+
+## API Evangelist rating
+
+**Kin Score 28.2** — thin · rubric 0.44.1 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 49.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 6.3 |
+| Access clarity | 0.0 |
+
+**Agent readiness 43.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | verified |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 5.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/heimostudio-com/](https://apis.io/providers/heimostudio-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Heimo Studio: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/heimostudio-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
